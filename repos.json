@@ -680,6 +680,41 @@
       "video"
     ]
   },
+  "tday-com/tday-plugins": {
+    "added_at": "2026-12-17",
+    "archived": false,
+    "categories": [
+      "MCPs"
+    ],
+    "description": "Plugin for Claude Code, Cursor, Codex and Grok Build that records narrated demo videos of the app you are building: the agent runs the app and records each narrated step through the tday.com MCP server, and tday.com adds the voiceover, captions, cursor and camera moves.",
+    "full_name": "tday-com/tday-plugins",
+    "html_url": "https://github.com/tday-com/tday-plugins",
+    "language": null,
+    "license": "MIT",
+    "pushed_at": "2026-12-16T05:06:49Z",
+    "stargazers_count": 0,
+    "topics": [
+      "ai-video",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "demo-as-code",
+      "demo-video",
+      "developer-tools",
+      "documentation",
+      "grok-build",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "product-demo",
+      "screen-recording",
+      "video-generation",
+      "walkthrough"
+    ]
+  },
   "twwch/comfyui-workflow-skill": {
     "added_at": "2026-04-26",
     "archived": false,
