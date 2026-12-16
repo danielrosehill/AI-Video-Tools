@@ -3,7 +3,7 @@
 A curated index of GitHub projects for AI-driven video production — ComfyUI workflows and skills, MCP servers, agent skill packs, and agentic video frameworks.
 
 **Last Updated:** 2026-04-26
-**Entries:** 37
+**Entries:** 38
 
 ---
 
@@ -261,6 +261,14 @@ MeiGen-AI-Design-MCP — Turn Claude Code / OpenClaw into your local Lovart. Loc
 ![Stars](https://img.shields.io/github/stars/jau123/MeiGen-AI-Design-MCP?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jau123/MeiGen-AI-Design-MCP?style=flat) ![Language](https://img.shields.io/github/languages/top/jau123/MeiGen-AI-Design-MCP?style=flat)
 
 ⭐ 689 · Last updated: 2026-04-23 · [jau123/MeiGen-AI-Design-MCP](https://github.com/jau123/MeiGen-AI-Design-MCP)
+
+### tday-plugins
+
+Plugin for Claude Code, Cursor, Codex and Grok Build that records narrated demo videos of the app you are building: the agent runs the app and records each narrated step through the tday.com MCP server, and tday.com adds the voiceover, captions, cursor and camera moves.
+
+![Stars](https://img.shields.io/github/stars/tday-com/tday-plugins?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tday-com/tday-plugins?style=flat) ![Language](https://img.shields.io/github/languages/top/tday-com/tday-plugins?style=flat)
+
+⭐ 0 · Last updated: 2026-12-16 · [tday-com/tday-plugins](https://github.com/tday-com/tday-plugins)
 
 ---
 
